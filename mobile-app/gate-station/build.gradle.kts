@@ -23,7 +23,7 @@ application {
 dependencies {
     implementation(project(":core:domain"))
     implementation(project(":fake-server"))
-    implementation("org.xerial:sqlite-jdbc:3.49.1.0")
+    implementation("org.xerial:sqlite-jdbc:3.54.1.0")
 
     testImplementation(platform(libs.junit.bom))
     testImplementation(libs.junit.jupiter)
